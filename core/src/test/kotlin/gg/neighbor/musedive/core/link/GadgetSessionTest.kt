@@ -61,7 +61,7 @@ class GadgetSessionTest {
         assertEquals("gadget-abc123", p.string("node_id"))
         assertEquals("linux", p.string("platform"))
         assertEquals("gadget", p.string("device_family"))
-        assertEquals("musedive-android", p.string("model_id"))
+        assertEquals("muse-android-control-phone", p.string("model_id"))
         assertEquals("Muse Android Control Phone", p.obj("metadata")!!.string("model_name"))
         assertEquals(false, p.boolean("is_wakeup_supported"))
         assertEquals(GadgetToolsTest.IPHONE_TOOLS, p.obj("commands_v2")!!.keys)
